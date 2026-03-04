@@ -1,0 +1,178 @@
+/* stu1: Minimalist Blue Vertical Card Layout */
+
+:root {
+  --bg-color: #001f3f;
+  --fg-color: #ffffff;
+  --accent: #0074d9;
+  --font-base: 1.2rem;
+  --font-large: 1.5rem;
+  --font-small: 1rem;
+}
+
+[data-contrast="high"] {
+  --bg-color: #000000;
+  --fg-color: #ffff00;
+  --accent: #ffdc00;
+}
+
+[data-textsize="small"] {
+  font-size: var(--font-small);
+}
+[data-textsize="medium"] {
+  font-size: var(--font-base);
+}
+[data-textsize="large"] {
+  font-size: var(--font-large);
+}
+
+body {
+  background-color: var(--bg-color);
+  color: var(--fg-color);
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+  margin: 0;
+  padding: 1rem;
+  display: flex;
+  flex-direction: column;
+  min-height: 100vh;
+}
+
+header {
+  background: linear-gradient(135deg, #001f3f 0%, #0074d9 100%);
+  color: white;
+  padding: 1.5rem;
+  text-align: center;
+  font-size: 2rem;
+  font-weight: 700;
+  border-radius: 8px;
+  box-shadow: 0 4px 15px rgba(0, 116, 217, 0.3);
+  letter-spacing: 1px;
+}
+
+main {
+  flex: 1;
+  margin-top: 2rem;
+  max-width: 500px;
+  margin-left: auto;
+  margin-right: auto;
+  width: 100%;
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+
+main h1 {
+  font-size: 1.8rem;
+  margin: 1rem 0 0.5rem;
+  font-weight: 600;
+}
+
+main p {
+  font-size: 1.4rem;
+  margin: 1rem 0;
+  padding: 1rem;
+  background-color: rgba(0, 116, 217, 0.15);
+  border-left: 4px solid var(--accent);
+  border-radius: 4px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+input,
+select {
+  padding: 1rem;
+  font-size: var(--font-base);
+  background-color: rgba(255, 255, 255, 0.1);
+  color: var(--fg-color);
+  border: 2px solid var(--accent);
+  border-radius: 4px;
+  transition: all 0.3s ease;
+}
+
+input:focus,
+select:focus {
+  outline: none;
+  background-color: rgba(255, 255, 255, 0.15);
+  border-color: #ffdc00;
+  box-shadow: 0 0 10px rgba(255, 220, 0, 0.5);
+}
+
+button {
+  padding: 1.2rem;
+  font-size: var(--font-base);
+  background-color: var(--accent);
+  color: var(--fg-color);
+  border: none;
+  border-radius: 4px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+}
+
+button:hover {
+  background-color: #0066cc;
+  transform: translateY(-2px);
+  box-shadow: 0 4px 12px rgba(0, 116, 217, 0.4);
+}
+
+button:focus {
+  outline: 3px solid #ffdc00;
+  outline-offset: 2px;
+}
+
+.menu-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+}
+
+.menu-list li button {
+  width: 100%;
+  text-align: left;
+  padding: 1.5rem;
+  font-size: 1.3rem;
+}
+
+ul {
+  padding-left: 1.5rem;
+  line-height: 1.8;
+}
+
+ul li {
+  margin: 0.5rem 0;
+  font-size: var(--font-base);
+}
+
+.settings {
+  display: flex;
+  gap: 1rem;
+  flex-wrap: wrap;
+  padding: 1rem;
+  background-color: rgba(0, 116, 217, 0.1);
+  border-radius: 4px;
+}
+
+.settings label {
+  display: flex;
+  align-items: center;
+  gap: 0.5rem;
+  font-size: 0.95rem;
+}
+
+.sr-only {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  margin: -1px;
+  overflow: hidden;
+  clip: rect(0, 0, 0, 0);
+  white-space: nowrap;
+  border: 0;
+}
